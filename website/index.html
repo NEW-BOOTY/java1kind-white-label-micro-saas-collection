@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>White-Label Micro-SaaS Collection — JAVA1KIND™</title><meta name="description" content="Ten white-label micro-SaaS applications under one collection console. Rebrand each with your name, colour and domain.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a0a0a;color:#d7d7d7;font-family:Georgia,'Times New Roman',serif}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;border-bottom:3px double #c9a227}
+.top img{height:44px}.top a{color:#e3c565;text-decoration:none;letter-spacing:.15em;text-transform:uppercase;font-size:.8rem}
+.hero{text-align:center;padding:56px 5vw 30px}.kicker{letter-spacing:.35em;text-transform:uppercase;color:#a8a8a8;font-size:.75rem}
+h1{font-size:clamp(2.2rem,6vw,4rem);font-weight:normal;margin:.3em 0}h1 em{color:#e3c565}
+.frame{max-width:1050px;margin:34px auto;padding:14px;border:2px solid #c9a227;outline:1px solid #555;outline-offset:8px;background:#111}
+.frame img{width:100%;display:block}.caption{text-align:center;color:#a8a8a8;font-style:italic;padding:10px}
+section{max-width:1050px;margin:0 auto;padding:36px 5vw}h2{font-weight:normal;border-bottom:1px solid #b91c1c;padding-bottom:8px;color:#e3c565}
+.wall{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:22px}
+.ex{background:#161616;border:1px solid #444;border-top:4px solid #c9a227;padding:20px;text-align:center}
+.ex .no{color:#b91c1c;font-size:1.6rem}.ex h3{font-weight:normal;margin:.4em 0}.ex p{color:#a8a8a8;font-size:.92rem}
+.plate{display:inline-block;margin-top:10px;border:1px solid #c9a227;color:#e3c565;padding:3px 12px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
+.lots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.lot{border:1px solid #c9a227;padding:26px;text-align:center;background:#111}.lot .price{font-size:2.4rem;color:#e3c565}.lot small{color:#a8a8a8}
+code{background:#161616;color:#e3c565;padding:2px 6px}pre{background:#111;border-left:3px solid #b91c1c;padding:16px;overflow:auto}
+.cta{display:inline-block;background:#c9a227;color:#0a0a0a;padding:13px 30px;text-decoration:none;font-weight:bold;letter-spacing:.08em}
+footer{text-align:center;color:#a8a8a8;border-top:3px double #c9a227;padding:28px}footer a{color:#e3c565}
+</style></head><body>
+<header class="top"><img src="assets/brand.webp" alt="JAVA1KIND"><a href="mailto:Java1kind@programmer.net">Acquire the collection</a></header>
+<div class="hero"><p class="kicker">The JAVA1KIND™ Gallery · Exhibit J1K-WMS-012</p><h1>White-Label <em>Micro-SaaS</em> Collection</h1>
+<p>Ten small, focused business applications, hung in one gallery — each waiting for your nameplate. Set the brand name, colour and custom domain per app from a single collection console.</p>
+<a class="cta" href="mailto:Java1kind@programmer.net?subject=White-Label%20Micro-SaaS%20Collection">Contact to purchase</a></div>
+<figure class="frame"><img src="assets/hero.webp" alt="Ten blank gold-framed application tiles awaiting a brand"><figcaption class="caption">Ten frames. Your brand on every plate.</figcaption></figure>
+<section><h2>The exhibits</h2><div class="wall"><article class="ex"><span class="no">01</span><h3>Appointment Booking</h3><p>Slots, booking, confirmation, cancellation</p><span class="plate">your brand here</span></article><article class="ex"><span class="no">02</span><h3>Uptime Monitoring</h3><p>Monitors, recorded checks, uptime % and status</p><span class="plate">your brand here</span></article><article class="ex"><span class="no">03</span><h3>Document Approval</h3><p>Submit → review → approve/reject with comments</p><span class="plate">your brand here</span></article><article class="ex"><span class="no">04</span><h3>Client Portal</h3><p>Token access, messages, file records</p><span class="plate">your brand here</span></article><article class="ex"><span class="no">05</span><h3>Subscription Tracker</h3><p>Monthly spend, renewals, cancellation</p><span class="plate">your brand here</span></article><article class="ex"><span class="no">06</span><h3>Inventory Management</h3><p>SKUs, quantity adjustments, low-stock alerts</p><span class="plate">your brand here</span></article><article class="ex"><span class="no">07</span><h3>Customer Feedback</h3><p>Submissions, ratings, tag analysis</p><span class="plate">your brand here</span></article><article class="ex"><span class="no">08</span><h3>Compliance Reminder</h3><p>Recurring tasks, overdue alerts, acknowledgements</p><span class="plate">your brand here</span></article><article class="ex"><span class="no">09</span><h3>Expense Tracker</h3><p>Category totals, reimbursement tracking</p><span class="plate">your brand here</span></article><article class="ex"><span class="no">10</span><h3>License Management</h3><p>Seat assignment, utilisation, expiry alerts</p><span class="plate">your brand here</span></article></div>
+<p>Each domain ships as a tested Python engine class in <code>src/micro_saas_collection.py</code> (55 tests) with a <code>WhiteLabelConfig</code> — app name, primary colour, logo text, support email, custom domain. The collection console (Flask + SQLite) manages per-app branding and can launch/stop the standalone micro-SaaS apps when they are installed beside it.</p></section>
+<section><h2>Honest limits</h2><p>The engines in this package are in-memory domain libraries, not hosted services: they hold state for the life of the process and are meant to be embedded or paired with the standalone micro-SaaS applications. The uptime engine records check results and computes uptime; it does not itself probe URLs. The client-portal file entry records file metadata, not file contents. Launching apps from the console requires those standalone apps present on the same machine (set <code>MICRO_APPS_ROOT</code>).</p></section>
+<section><h2>How it runs — no Docker required</h2><pre>./install.sh   # creates a local venv, installs Flask stack
+./start.sh     # console at http://127.0.0.1:5012
+python -m pytest tests/ -v</pre><p>Plain Python 3 + Flask + SQLite. Docker is optional, never required. First run creates your admin account; data stays on your machine.</p></section>
+<section><h2>Catalogue prices (one-time, USD)</h2><div class="lots">
+<div class="lot"><h3>Introductory</h3><div class="price">$32</div><small>Evaluate the collection</small></div>
+<div class="lot"><h3>Professional</h3><div class="price">$64</div><small>Run it under your brand</small></div>
+<div class="lot"><h3>Commercial</h3><div class="price">$129</div><small>Commercial white-label use</small></div></div>
+<p>Confirm tier rights before purchase: <a href="mailto:Java1kind@programmer.net" style="color:#e3c565">Java1kind@programmer.net</a></p></section>
+<footer><p>Copyright © 2026 Devin B. Royal. All Rights Reserved.</p><p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:Java1kind@programmer.net">Java1kind@programmer.net</a></p></footer></body></html>

@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Setup{% endblock %}
+{% block content %}
+<div style="max-width:440px;margin:80px auto">
+  <div class="card">
+    <h2 style="margin-bottom:8px;color:var(--accent)">JAVA1KIND™</h2>
+    <p style="color:var(--muted);margin-bottom:20px;font-size:13px">Create your administrator account to get started.</p>
+    <form method="POST" action="{{ url_for('auth.setup') }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <div class="field"><label>Full Name</label><input type="text" name="name" required></div>
+      <div class="field"><label>Email</label><input type="email" name="email" required></div>
+      <div class="field"><label>Password (min 8 chars)</label><input type="password" name="password" required minlength="8"></div>
+      <button type="submit" class="btn btn-primary" style="width:100%">Create Account &amp; Launch</button>
+    </form>
+  </div>
+</div>
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% endblock %}

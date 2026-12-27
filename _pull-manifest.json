@@ -1,0 +1,139 @@
+{
+  "remote": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS",
+  "files": [
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/CHANGELOG.md",
+      "listed_size": 507,
+      "written_size": 507,
+      "resumed": true
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/INSTALL.md",
+      "listed_size": 541,
+      "written_size": 541,
+      "resumed": true
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/LICENSE.md",
+      "listed_size": 402,
+      "written_size": 402,
+      "resumed": true
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/QUICKSTART.md",
+      "listed_size": 605,
+      "written_size": 605,
+      "resumed": true
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/README.md",
+      "listed_size": 1489,
+      "written_size": 1489,
+      "resumed": true
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/SECURITY.md",
+      "listed_size": 594,
+      "written_size": 594,
+      "resumed": true
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/START-HERE.md",
+      "listed_size": 739,
+      "written_size": 739,
+      "resumed": true
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/SUPPORT.md",
+      "listed_size": 661,
+      "written_size": 661,
+      "resumed": true
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/VERSION",
+      "listed_size": 6,
+      "written_size": 6
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/install.sh",
+      "listed_size": 660,
+      "written_size": 660
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/migrations/001_initial.sql",
+      "listed_size": 223,
+      "written_size": 223
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/requirements.txt",
+      "listed_size": 186,
+      "written_size": 186
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/src/app.py",
+      "listed_size": 11201,
+      "written_size": 11201
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/src/micro_saas_collection.py",
+      "listed_size": 30263,
+      "written_size": 30263
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/src/templates/app_detail.html",
+      "listed_size": 2089,
+      "written_size": 2089
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/src/templates/base.html",
+      "listed_size": 3953,
+      "written_size": 3953
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/src/templates/dashboard.html",
+      "listed_size": 3513,
+      "written_size": 3513
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/src/templates/list.html",
+      "listed_size": 2408,
+      "written_size": 2408
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/src/templates/login.html",
+      "listed_size": 850,
+      "written_size": 850
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/src/templates/setup.html",
+      "listed_size": 1011,
+      "written_size": 1011
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/start.sh",
+      "listed_size": 798,
+      "written_size": 798
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/status.sh",
+      "listed_size": 424,
+      "written_size": 424
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/stop.sh",
+      "listed_size": 378,
+      "written_size": 378
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/tests/test_micro_saas_collection.py",
+      "listed_size": 18027,
+      "written_size": 18027
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/12-WHITE-LABEL-MICRO-SAAS/uninstall.sh",
+      "listed_size": 409,
+      "written_size": 409
+    }
+  ],
+  "skipped": []
+}

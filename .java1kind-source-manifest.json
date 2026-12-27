@@ -1,0 +1,24 @@
+{
+  "repository": "NEW-BOOTY/java1kind-white-label-micro-saas-collection",
+  "asset_id": "J1K-0098",
+  "canonical_name": "White-Label Micro-SaaS Collection",
+  "created_by": "Devin B. Royal",
+  "copyright": "Copyright \u00a9 2026 Devin B. Royal. All Rights Reserved.",
+  "visibility": "public",
+  "mapping_confidence": "exact",
+  "components": [
+    {
+      "source": "portfolio-completion-20261211/12-WHITE-LABEL-MICRO-SAAS",
+      "destination": ".",
+      "files": 31
+    }
+  ],
+  "exclusions": [
+    "credentials and private keys",
+    "environment files except examples/templates",
+    "runtime state and databases",
+    "dependency directories",
+    "logs, backups, archives, and generated build caches",
+    "files over 50 MB"
+  ]
+}

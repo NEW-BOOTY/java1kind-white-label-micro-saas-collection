@@ -1,0 +1,5 @@
+-- Copyright © Devin B. Royal. All Rights Reserved.
+-- Initial schema for J1K-WMS-012
+-- Managed by Flask-SQLAlchemy (db.create_all())
+-- This file is a reference copy.
+-- Copyright © Devin B. Royal. All Rights Reserved.

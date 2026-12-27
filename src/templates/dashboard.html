@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}Micro-SaaS Collection{% endblock %}
+{% block content %}
+<div class="page-title">🏷️ White-Label Micro-SaaS Collection</div>
+<div class="stat-grid">
+  <div class="stat-card"><div class="stat-val">10</div><div class="stat-lbl">Total Apps</div></div>
+  <div class="stat-card"><div class="stat-val" style="color:var(--success)">{{running}}</div><div class="stat-lbl">Running</div></div>
+  <div class="stat-card"><div class="stat-val" style="color:var(--warn)">{{10 - running}}</div><div class="stat-lbl">Stopped</div></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.85rem">
+{% for a in apps %}
+{% set s = statuses.get(a.id, {}) %}
+{% set cfg = configs.get(a.id) %}
+<div class="card" style="border-left:3px solid {{'var(--success)' if s.running else 'var(--border)'}}">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:.4rem">
+    <div style="font-size:1.1rem">{{a.icon}}</div>
+    <span class="badge {{'badge-green' if s.running else 'badge-gray'}}">{{'Running' if s.running else 'Stopped'}}</span>
+  </div>
+  <div style="font-size:.88rem;font-weight:700;color:var(--text);margin-bottom:.2rem">
+    {{cfg.brand_name if cfg and cfg.brand_name else a.name}}
+  </div>
+  <div style="font-size:.7rem;color:var(--text3);margin-bottom:.6rem">{{a.category}} · Port {{a.port}}</div>
+  <div style="font-size:.72rem;color:var(--text2);margin-bottom:.7rem">{{a.desc[:80]}}…</div>
+  <div style="display:flex;gap:.4rem;flex-wrap:wrap">
+    <a href="{{ url_for('main.app_detail', app_id=a.id) }}" class="btn btn-secondary" style="font-size:.68rem;padding:.2rem .55rem">Configure</a>
+    {% if s.running %}
+    <a href="{{s.url}}" target="_blank" class="btn btn-primary" style="font-size:.68rem;padding:.2rem .55rem">↗ Open</a>
+    <button onclick="stopApp('{{a.id}}',this)" class="btn btn-danger" style="font-size:.68rem;padding:.2rem .55rem">■ Stop</button>
+    {% else %}
+    <button onclick="launchApp('{{a.id}}',this)" class="btn btn-success" style="font-size:.68rem;padding:.2rem .55rem">▶ Launch</button>
+    {% endif %}
+  </div>
+</div>
+{% endfor %}
+</div>
+<div id="toast" style="display:none;position:fixed;bottom:1.5rem;right:1.5rem;background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:.6rem 1rem;font-size:.8rem;color:var(--text);z-index:999"></div>
+<script>
+function getCsrf() {
+  const m = document.cookie.match(/csrf_token=([^;]+)/);
+  return m ? decodeURIComponent(m[1]) : '';
+}
+function showToast(msg, color) {
+  var t = document.getElementById('toast'); t.textContent = msg; t.style.color = color || 'var(--text)'; t.style.display='block';
+  setTimeout(() => t.style.display='none', 3000);
+}
+function launchApp(id, btn) {
+  btn.disabled = true; btn.textContent = '⏳';
+  fetch('/api/launch/' + id, {method:'POST', headers:{'X-CSRFToken':getCsrf()}})
+    .then(r => r.json()).then(d => {
+      if (d.ok) { showToast('Launched ' + id + ' on port ' + d.port, '#86efac'); setTimeout(() => location.reload(), 2000); }
+      else { showToast('Error: ' + d.error, '#fca5a5'); btn.disabled=false; btn.textContent='▶ Launch'; }
+    });
+}
+function stopApp(id, btn) {
+  btn.disabled = true; btn.textContent = '⏳';
+  fetch('/api/stop/' + id, {method:'POST', headers:{'X-CSRFToken':getCsrf()}})
+    .then(r => r.json()).then(d => { showToast('Stopped ' + id, '#94a3b8'); setTimeout(() => location.reload(), 1000); });
+}
+</script>
+{% endblock %}

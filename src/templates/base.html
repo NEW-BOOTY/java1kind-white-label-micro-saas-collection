@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% block title %}White-Label Micro-SaaS Collection{% endblock %} — JAVA1KIND™</title>
+<style>
+:root{--bg:#ffffff;--surface:#f7f8fa;--border:#e5e7eb;--text:#1f2328;--muted:#57606a;--accent:#3b82d4;--success:#16a34a;--warning:#d97706;--danger:#dc2626}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"Segoe UI",system-ui,sans-serif;font-size:14px;line-height:1.6;color:var(--text);background:var(--bg)}
+.sidebar{position:fixed;top:0;left:0;width:220px;height:100vh;background:var(--surface);border-right:1px solid var(--border);padding:20px 0;overflow-y:auto}
+.sidebar .brand{padding:0 20px 20px;border-bottom:1px solid var(--border);font-weight:700;color:var(--accent)}
+.sidebar nav a{display:block;padding:8px 20px;color:var(--text);text-decoration:none;font-size:13px}
+.sidebar nav a:hover,.sidebar nav a.active{background:var(--border);color:var(--accent)}
+.logout{position:absolute;bottom:0;width:100%;padding:16px 20px;border-top:1px solid var(--border)}
+.main{margin-left:220px;padding:24px;min-height:100vh}
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid var(--border)}
+.btn{display:inline-flex;align-items:center;padding:8px 16px;border-radius:6px;border:1px solid var(--border);background:var(--surface);color:var(--text);text-decoration:none;font-size:13px;cursor:pointer}
+.btn-primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn-danger{background:var(--danger);color:#fff;border-color:var(--danger)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:20px;margin-bottom:16px}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin-bottom:24px}
+.stat-card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:16px;text-align:center}
+.stat-card .value{font-size:28px;font-weight:700;color:var(--accent)}
+.stat-card .label{font-size:12px;color:var(--muted);margin-top:4px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--border);font-size:13px}
+th{background:var(--surface);font-weight:600}
+.badge{display:inline-block;padding:2px 8px;border-radius:12px;font-size:11px;font-weight:600}
+.badge-green{background:#dcfce7;color:var(--success)}.badge-yellow{background:#fef3c7;color:var(--warning)}
+.badge-red{background:#fee2e2;color:var(--danger)}.badge-blue{background:#dbeafe;color:var(--accent)}
+.alert{padding:12px 16px;border-radius:6px;margin-bottom:16px;font-size:13px}
+.alert-success{background:#dcfce7;color:var(--success);border:1px solid #bbf7d0}
+.alert-error{background:#fee2e2;color:var(--danger);border:1px solid #fecaca}
+form .field{margin-bottom:16px}
+form label{display:block;font-size:12px;font-weight:600;margin-bottom:4px;color:var(--muted)}
+form input,form select,form textarea{width:100%;padding:8px 12px;border:1px solid var(--border);border-radius:6px;font-size:13px}
+</style>
+</head>
+<body>
+{% if current_user.is_authenticated %}
+<div class="sidebar">
+  <div class="brand">JAVA1KIND™<br><small style="font-weight:400;font-size:11px;">{% block sidebar_title %}{% endblock %}</small></div>
+  <nav>{% block sidebar_nav %}{% endblock %}</nav>
+  <div class="logout">
+    <a href="{{ url_for('auth.logout') }}" class="btn" style="width:100%;justify-content:center">Logout</a>
+  </div>
+</div>
+{% endif %}
+<div class="main">
+{% with messages = get_flashed_messages(with_categories=true) %}
+{% for category, message in messages %}
+<div class="alert alert-{{ 'success' if category == 'success' else 'error' }}">{{ message }}</div>
+{% endfor %}
+{% endwith %}
+{% block content %}{% endblock %}
+</div>
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+</body>
+</html>

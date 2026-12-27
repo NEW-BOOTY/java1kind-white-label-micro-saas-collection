@@ -1,0 +1,56 @@
+{%- extends "base.html" -%}
+{%- block sidebar_title -%}White-Label Micro-SaaS Collection{%- endblock -%}
+{%- block sidebar_nav -%}
+    <a href="{{ url_for('main.dashboard') }}" class="{{ 'active' if request.endpoint == 'main.dashboard' else '' }}">Dashboard</a>
+    <a href="{{ url_for('main.apps') }}" class="{{ 'active' if request.endpoint == 'main.apps' else '' }}">Micro-SaaS Apps</a>
+{%- endblock -%}
+{%- block title -%}{{ title }}{%- endblock -%}
+{%- block content -%}
+<div class="header">
+  <h2 style="font-size:18px;font-weight:600">{{ title }}</h2>
+  {%- if add_fields -%}
+  <button class="btn btn-primary" onclick="document.getElementById('add-modal').style.display='flex'">+ Add New</button>
+  {%- endif -%}
+</div>
+{%- if add_fields -%}
+<div id="add-modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:999;align-items:center;justify-content:center" onclick="if(event.target===this)this.style.display='none'">
+  <div class="card" style="width:460px;max-height:90vh;overflow-y:auto">
+    <div style="display:flex;justify-content:space-between;margin-bottom:16px">
+      <h3>Add {{ title }}</h3>
+      <button onclick="document.getElementById('add-modal').style.display='none'" style="background:none;border:none;font-size:18px;cursor:pointer">x</button>
+    </div>
+    <form method="POST">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      {%- for fname, flabel, ftype, freq in add_fields -%}
+      <div class="field">
+        <label>{{ flabel }}{%- if freq -%} *{%- endif -%}</label>
+        <input type="{{ ftype }}" name="{{ fname }}"{%- if freq -%} required{%- endif -%}>
+      </div>
+      {%- endfor -%}
+      <button type="submit" class="btn btn-primary" style="width:100%">Save</button>
+    </form>
+  </div>
+</div>
+{%- endif -%}
+{%- if items -%}
+<div style="overflow-x:auto">
+<table>
+  <thead><tr>
+    {%- for f in fields -%}<th>{{ f | replace('_',' ') | title }}</th>{%- endfor -%}
+  </tr></thead>
+  <tbody>
+  {%- for item in items -%}
+  <tr>
+    {%- for f in fields -%}
+    <td>{{ getattr(item, f, '') }}</td>
+    {%- endfor -%}
+  </tr>
+  {%- endfor -%}
+  </tbody>
+</table>
+</div>
+{%- else -%}
+<div class="card" style="text-align:center;color:var(--muted);padding:40px">No records yet. Click &ldquo;+ Add New&rdquo; to get started.</div>
+{%- endif -%}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{%- endblock -%}
